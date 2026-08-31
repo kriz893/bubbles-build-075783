@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaPulse | Next-Gen Crypto Analytics & Intelligence</title>
+  <meta name="description" content="Decipher the crypto market with quantum precision. Real-time whale tracking, predictive AI trading signals, and deep liquidity analytics.">
+  <meta property="og:title" content="NovaPulse - Next-Gen Crypto Analytics & Intelligence">
+  <meta property="og:description" content="Decipher the crypto market with quantum precision. Real-time analytics, predictive AI, and DeFi portfolio management.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://novapulse.io">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=1200&q=80">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            cyan: { 400: '#22d3ee', 500: '#06b6d4' },
+            purple: { 500: '#a855f7', 600: '#9333ea' }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .glow-cyan { box-shadow: 0 0 25px -5px rgba(6, 182, 212, 0.4); }
+    .glow-purple { box-shadow: 0 0 25px -5px rgba(147, 51, 234, 0.4); }
+    .glass-card { background: rgba(15, 23, 42, 0.75); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.08); }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-cyan-500 selection:text-slate-950">
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-50 glass-card border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div class="flex items-center space-x-3 cursor-pointer" onclick="showTab('hero-section')">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-purple-600 flex items-center justify-center glow-cyan">
+          <i class="fa-solid fa-bolt text-slate-950 text-xl"></i>
+        </div>
+        <span class="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-200 to-cyan-400 bg-clip-text text-transparent">
+          NovaPulse
+        </span>
+      </div>
+      
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+        <button onclick="showTab('hero-section')" class="hover:text-cyan-400 transition-colors">Overview</button>
+        <button onclick="scrollToSection('features')" class="hover:text-cyan-400 transition-colors">Features</button>
+        <button onclick="scrollToSection('terminal')" class="hover:text-cyan-400 transition-colors">Terminal</button>
+        <button onclick="scrollToSection('pricing')" class="hover:text-cyan-400 transition-colors">Pricing</button>
+      </nav>
+
+      <div class="flex items-center space-x-4">
+        <a href="#pricing" class="hidden sm:inline-flex items-center text-sm font-medium text-slate-300 hover:text-white transition-colors">
+          Sign In
+        </a>
+        <a href="#pricing" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-gradient-to-r from-cyan-500 to-purple-600 text-white hover:opacity-90 transition-all glow-cyan hover:scale-[1.02]">
+          Launch App <i class="fa-solid fa-arrow-right-long ml-2 text-xs"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero-section" class="relative pt-12 pb-20 md:pt-24 md:pb-32 overflow-hidden">
+      <!-- Gradient Orbs -->
+      <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-cyan-500/10 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
+      <div class="absolute top-1/3 right-10 w-[400px] h-[400px] bg-purple-600/10 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <!-- Badge -->
+        <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full glass-card border-cyan-500/30 text-cyan-400 text-xs sm:text-sm font-semibold mb-8 glow-cyan">
+          <span class="flex h-2 w-2 rounded-full bg-cyan-400 animate-pulse"></span>
+          <span>v2.4 Released • Predictive AI Alpha Signals</span>
+          <i class="fa-solid fa-chevron-right text-xs opacity-70"></i>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white max-w-5xl mx-auto leading-tight sm:leading-none mb-6">
+          Decipher the Crypto Cosmos with <span class="bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500 bg-clip-text text-transparent">Quantum Precision</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-lg sm:text-xl text-slate-400 max-w-3xl mx-auto font-normal leading-relaxed mb-10">
+          Real-time institutional liquidity tracking, AI-powered whale movement alerts, and automated cross-chain DeFi intelligence tailored for profitable execution.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+          <a href="#pricing" class="w-full sm:w-auto px-8 py-4 rounded-xl text-base font-bold bg-gradient-to-r from-cyan-500 to-purple-600 text-white hover:opacity-95 transition-all glow-cyan hover:scale-[1.02]">
+            Start 14-Day Free Trial
+          </a>
+          <button onclick="scrollToSection('terminal')" class="w-full sm:w-auto px-8 py-4 rounded-xl text-base font-semibold glass-card text-slate-200 hover:text-white hover:bg-slate-900/80 transition-all border border-slate-700/60 flex items-center justify-center space-x-2">
+            <i class="fa-solid fa-circle-play text-cyan-400"></i>
+            <span>Explore Live Terminal</span>
+          </button>
+        </div>
+
+        <!-- Real-Time Data Tickers (Widgets) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto text-left">
+          <!-- Widget 1: Bitcoin -->
+          <div class="glass-card p-5 rounded-2xl hover:border-cyan-500/40 transition-all group">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-full bg-amber-500/10 flex items-center justify-center text-amber-500">
+                  <i class="fa-bold fa-bitcoin text-xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-white group-hover:text-cyan-400 transition-colors">Bitcoin</h3>
+                  <span class="text-xs text-slate-400">BTC/USD</span>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-400 text-xs font-bold border border-emerald-500/20">
+                <i class="fa-solid fa-arrow-trend-up mr-1"></i>+4.82%
+              </span>
+            </div>
+            <div class="flex items-baseline justify-between">
+              <span class="text-2xl font-extrabold text-white">$68,420.50</span>
+              <span class="text-xs text-slate-400">Vol: $28.4B</span>
+            </div>
+            <div class="mt-3 h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-cyan-500 to-emerald-400 w-3/4 rounded-full"></div>
+            </div>
+          </div>
+
+          <!-- Widget 2: Ethereum -->
+          <div class="glass-card p-5 rounded-2xl hover:border-purple-500/40 transition-all group">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-full bg-indigo-500/10 flex items-center justify-center text-indigo-400">
+                  <i class="fa-ethereum fa-brands text-xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-white group-hover:text-purple-400 transition-colors">Ethereum</h3>
+                  <span class="text-xs text-slate-400">ETH/USD</span>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-400 text-xs font-bold border border-emerald-500/20">
+                <i class="fa-solid fa-arrow-trend-up mr-1"></i>+6.15%
+              </span>
+            </div>
+            <div class="flex items-baseline justify-between">
+              <span class="text-2xl font-extrabold text-white">$3,540.12</span>
+              <span class="text-xs text-slate-400">Vol: $14.1B</span>
+            </div>
+            <div class="mt-3 h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-purple-500 to-pink-500 w-4/5 rounded-full"></div>
+            </div>
+          </div>
+
+          <!-- Widget 3: Solana -->
+          <div class="glass-card p-5 rounded-2xl hover:border-cyan-500/40 transition-all group">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-400">
+                  <i class="fa-solid fa-sun text-xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-white group-hover:text-cyan-400 transition-colors">Solana</h3>
+                  <span class="text-xs text-slate-400">SOL/USD</span>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-400 text-xs font-bold border border-emerald-500/20">
+                <i class="fa-solid fa-arrow-trend-up mr-1"></i>+12.40%
+              </span>
+            </div>
+            <div class="flex items-baseline justify-between">
+              <span class="text-2xl font-extrabold text-white">$184.90</span>
+              <span class="text-xs text-slate-400">Vol: $8.9B</span>
+            </div>
+            <div class="mt-3 h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-cyan-400 to-purple-500 w-11/12 rounded-full"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Features Toggle Section -->
+    <section id="features" class="py-20 relative bg-slate-900/50 border-y border-slate-800/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <h2 class="text-3xl sm:text-5xl font-black text-white tracking-tight mb-4">
+            Architected for <span class="text-cyan-400">Unfair Advantage</span>
+          </h2>
+          <p class="text-slate-400 text-base sm:text-lg">
+            Switch between specialized engines designed to track smart money before it makes headlines.
+          </p>
+          
+          <!-- Feature Toggle Tabs Header -->
+          <div class="flex flex-wrap justify-center gap-2 mt-8 p-1.5 glass-card rounded-2xl max-w-xl mx-auto">
+            <button id="tab-btn-whale" onclick="switchFeatureTab('whale')" class="px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-gradient-to-r from-cyan-500 to-purple-600 text-white shadow-lg shadow-cyan-500/20">
+              <i class="fa-solid fa-fish-fins mr-2"></i>Whale Radar
+            </button>
+            <button id="tab-btn-ai" onclick="switchFeatureTab('ai')" class="px-5 py-2.5 rounded-xl text-sm font-bold transition-all text-slate-400 hover:text-white">
+              <i class="fa-solid fa-brain mr-2"></i>Predictive AI
+            </button>
+            <button id="tab-btn-defi" onclick="switchFeatureTab('defi')" class="px-5 py-2.5 rounded-xl text-sm font-bold transition-all text-slate-400 hover:text-white">
+              <i class="fa-solid fa-chart-pie mr-2"></i>DeFi Flow
+            </button>
+          </div>
+        </div>
+
+        <!-- Tab Contents -->
+        <div class="max-w-5xl mx-auto">
+          <!-- Tab Content: Whale Radar -->
+          <div id="tab-content-whale" class="glass-card rounded-3xl p-6 sm:p-10 border border-slate-800 relative overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+              <div>
+                <div class="w-12 h-12 rounded-2xl bg-cyan-500/10 flex items-center justify-center text-cyan-400 mb-6 glow-cyan">
+                  <i class="fa-solid fa-fish-fins text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">Institutional Whale & Wallet Tracking</h3>
+                <p class="text-slate-400 mb-6 leading-relaxed">
+                  Monitor high-net-worth wallet accumulations in sub-milliseconds. Get instant push notifications when top 100 holders move capital to exchanges.
+                </p>
+                <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                  <li class="flex items-center"><i class="fa-solid fa-circle-check text-cyan-400 mr-3"></i>Real-time exchange inflow/outflow metrics</li>
+                  <li class="flex items-center"><i class="fa-solid fa-circle-check text-cyan-400 mr-3"></i>Smart Money label identification</li>
+                  <li class="flex items-center"><i class="fa-solid fa-circle-check text-cyan-400 mr-3"></i>Automated Telegram & Discord webhook alerts</li>
+                </ul>
+              </div>
+              <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800 space-y-4 font-mono text-xs">
+                <div class="flex justify-between items-center border-b border-slate-800 pb-3 text-slate-400">
+                  <span>ALERT LOG</span>
+                  <span class="text-cyan-400 animate-pulse">● LIVE STREAM</span>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-900 border border-slate-800/80 flex justify-between items-center">
+                  <div class="flex items-center space-x-3">
+                    <i class="fa-solid fa-arrow-up-right-from-square text-emerald-400"></i>
+                    <div>
+                      <div class="text-white font-bold">1,250 BTC ($85.5M) transferred</div>
+                      <div class="text-slate-500">Unknown Wallet ➔ Binance</div>
+                    </div>
+                  </div>
+                  <span class="text-slate-500">2s ago</span>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-900 border border-slate-800/80 flex justify-between items-center">
+                  <div class="flex items-center space-x-3">
+                    <i class="fa-solid fa-arrow-down-left-and-arrow-up-right-to-base text-purple-400"></i>
+                    <div>
+                      <div class="text-white font-bold">4,800 ETH ($17.0M) staked</div>
+                      <div class="text-slate-500">Lido Protocol Contract</div>
+                    </div>
+                  </div>
+                  <span class="text-slate-500">14s ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab Content: Predictive AI (Hidden by default) -->
+          <div id="tab-content-ai" class="hidden glass-card rounded-3xl p-6 sm:p-10 border border-slate-800 relative overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+              <div>
+                <div class="w-12 h-12 rounded-2xl bg-purple-500/10 flex items-center justify-center text-purple-400 mb-6 glow-purple">
+                  <i class="fa-solid fa-brain text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">Neural Market Pattern Recognition</h3>
+                <p class="text-slate-400 mb-6 leading-relaxed">
+                  Our proprietary ML models analyze order book depth, social sentiment, and historical volatility to generate backtested alpha signals.
+                </p>
+                <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                  <li class="flex items-center"><i class="fa-solid fa-circle-check text-purple-400 mr-3"></i>92.4% Backtested signal accuracy</li>
+                  <li class="flex items-center"><i class="fa-solid fa-circle-check text-purple-400 mr-3"></i>Automated liquidation heatmap overlays</li>
+                  <li class="flex items-center"><i class="fa-solid fa-circle-check text-purple-400 mr-3"></i>Risk-adjusted portfolio auto-rebalancing</li>
+                </ul>
+              </div>
+              <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800 text-center space-y-4">
+                <div class="text-xs text-purple-400 font-mono">AI CONFIDENCE SCORE</div>
+                <div class="text-5xl font-black text-white">89.6%</div>
+                <div class="inline-block px-4 py-1.5 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-bold">
+                  STRONG BULLISH BREAKOUT EXPECTED
+                </div>
+                <div class="pt-4 grid grid-cols-2 gap-4 text-left font-mono text-xs text-slate-400 border-t border-slate-800">
+                  <div>Target 1: <span class="text-white font-bold">$72,500</span></div>
+                  <div>Stop Loss: <span class="text-slate-400 font-bold">$65,100</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab Content: DeFi Flow (Hidden by default) -->
+          <div id="tab-content-defi" class="hidden glass-card rounded-3xl p-6 sm:p-10 border border-slate-800 relative overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+              <div>
+                <div class="w-12 h-12 rounded-2xl bg-pink-500/10 flex items-center justify-center text-pink-400 mb-6 glow-purple">
+                  <i class="fa-solid fa-chart-pie text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">Cross-Chain Liquidity Engine</h3>
+                <p class="text-slate-400 mb-6 leading-relaxed">
+                  Track TVL migration across Ethereum, Solana, Arbitrum, and 20+ L1/L2 chains to find yield opportunities before pool dilution.
+                </p>
+                <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                  <li class="flex items-center"><i class="fa-solid fa-circle-check text-pink-400 mr-3"></i>Real-time DEX volume aggregators</li>
+                  <li class="flex items-center"><i class="fa-solid fa-circle-check text-pink-400 mr-3"></i>Impermanent loss calculators</li>
+                  <li class="flex items-center"><i class="fa-solid fa-circle-check text-pink-400 mr-3"></i>Cross-chain bridge risk scores</li>
+                </ul>
+              </div>
+              <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800 space-y-4 text-sm">
+                <div class="flex justify-between text-slate-400 font-mono text-xs">
+                  <span>TOP LIQUIDITY POOL</span>
+                  <span class="text-cyan-400">24H APY</span>
+                </div>
+                <div class="flex items-center justify-between p-3 bg-slate-900 rounded-xl">
+                  <span class="font-bold text-white">SOL / USDC (Raydium)</span>
+                  <span class="font-extrabold text-emerald-400">42.8%</span>
+                </div>
+                <div class="flex items-center justify-between p-3 bg-slate-900 rounded-xl">
+                  <span class="font-bold text-white">ETH / USDT (Uniswap v3)</span>
+                  <span class="font-extrabold text-emerald-400">28.4%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Terminal Live Dashboard Preview -->
+    <section id="terminal" class="py-24 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-3xl sm:text-5xl font-black text-white tracking-tight mb-4">
+            Institutional Intelligence Terminal
+          </h2>
+          <p class="text-slate-400 text-lg">
+            A unified workspace tailored for high-frequency traders, funds, and serious analysts.
+          </p>
+        </div>
+
+        <!-- Interactive Mock Terminal Box -->
+        <div class="glass-card rounded-2xl border border-slate-800 overflow-hidden shadow-2xl shadow-cyan-950/40 max-w-5xl mx-auto">
+          <!-- Mac-style Bar -->
+          <div class="bg-slate-900 px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+              <div class="w-3 h-3 rounded-full bg-rose-500"></div>
+              <div class="w-3 h-3 rounded-full bg-amber-500"></div>
+              <div class="w-3 h-3 rounded-full bg-emerald-500"></div>
+              <span class="text-xs text-slate-500 font-mono ml-3">novapulse-pro-v2.4.sh</span>
+            </div>
+            <div class="text-xs font-mono text-slate-400 hidden sm:block">
+              LATENCY: <span class="text-emerald-400">14ms</span> | CONNECTED
+            </div>
+          </div>
+          <!-- Mock Terminal Body -->
+          <div class="p-6 bg-slate-950/90 font-mono text-sm space-y-6">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center border-b border-slate-800/80 pb-6">
+              <div class="bg-slate-900/60 p-3 rounded-xl border border-slate-800">
+                <div class="text-xs text-slate-500">TOTAL CRYPTO CAP</div>
+                <div class="text-lg font-bold text-white mt-1">$2.64 Trillion</div>
+              </div>
+              <div class="bg-slate-900/60 p-3 rounded-xl border border-slate-800">
+                <div class="text-xs text-slate-500">24H AGGREGATE VOL</div>
+                <div class="text-lg font-bold text-cyan-400 mt-1">$142.8 Billion</div>
+              </div>
+              <div class="bg-slate-900/60 p-3 rounded-xl border border-slate-800">
+                <div class="text-xs text-slate-500">FEAR & GREED</div>
+                <div class="text-lg font-bold text-emerald-400 mt-1">78 (Extreme Greed)</div>
+              </div>
+              <div class="bg-slate-900/60 p-3 rounded-xl border border-slate-800">
+                <div class="text-xs text-slate-500">ACTIVE WHALE SIGNAL</div>
+                <div class="text-lg font-bold text-purple-400 mt-1">BUY / ACCUMULATE</div>
+              </div>
+            </div>
+            <!-- Animated Sparklines / Bars Placeholder -->
+            <div class="space-y-3">
+              <div class="flex justify-between text-xs text-slate-400">
+                <span>NETWORK ORDERBOOK LIQUIDITY SPECTRUM</span>
+                <span class="text-cyan-400">BUY 64% vs SELL 36%</span>
+              </div>
+              <div class="h-4 w-full bg-slate-900 rounded-lg overflow-hidden flex p-0.5 border border-slate-800">
+                <div class="h-full bg-cyan-500 rounded-l w-[64%] animate-pulse"></div>
+                <div class="h-full bg-rose-500 rounded-r w-[36%]"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 relative bg-slate-900/30 border-t border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-3xl sm:text-5xl font-black text-white tracking-tight mb-4">
+            Transparent Pricing for <span class="text-purple-400">Every Trader</span>
+          </h2>
+          <p class="text-slate-400 text-lg">
+            Choose the engine package that matches your trading strategy.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
+          <!-- Tier 1 -->
+          <div class="glass-card rounded-3xl p-8 flex flex-col justify-between border border-slate-800 hover:border-slate-700 transition-all">
+            <div>
+              <h3 class="text-xl font-bold text-white mb-2">Starter Signals</h3>
+              <p class="text-slate-400 text-xs mb-6">For individual traders stepping into web3 analytics.</p>
+              <div class="mb-6">
+                <span class="text-4xl font-black text-white">$29</span>
+                <span class="text-slate-400 text-sm">/ month</span>
+              </div>
+              <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                <li class="flex items-center"><i class="fa-solid fa-check text-cyan-400 mr-3"></i>10 Whale Trackers</li>
+                <li class="flex items-center"><i class="fa-solid fa-check text-cyan-400 mr-3"></i>Basic AI Market Signals</li>
+                <li class="flex items-center"><i class="fa-solid fa-check text-cyan-400 mr-3"></i>5 min Latency Alerts</li>
+              </ul>
+            </div>
+            <button class="w-full py-3.5 rounded-xl font-bold bg-slate-800 hover:bg-slate-700 text-white transition-colors">
+              Start Free Trial
+            </button>
+          </div>
+
+          <!-- Tier 2 (Featured) -->
+          <div class="glass-card rounded-3xl p-8 flex flex-col justify-between border-2 border-cyan-500/80 relative glow-cyan bg-slate-900/80 transform md:-translate-y-2">
+            <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-cyan-500 to-purple-600 text-slate-950 text-xs font-black uppercase tracking-wider px-4 py-1.5 rounded-full shadow-lg">
+              MOST POPULAR
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-white mb-2">Pro Terminal</h3>
+              <p class="text-slate-400 text-xs mb-6">For active traders requiring real-time execution & AI.</p>
+              <div class="mb-6">
+                <span class="text-4xl font-black text-white">$79</span>
+                <span class="text-slate-400 text-sm">/ month</span>
+              </div>
+              <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                <li class="flex items-center"><i class="fa-solid fa-check text-cyan-400 mr-3"></i>Unlimited Whale Tracking</li>
+                <li class="flex items-center"><i class="fa-solid fa-check text-cyan-400 mr-3"></i>Full Predictive AI Access</li>
+                <li class="flex items-center"><i class="fa-solid fa-check text-cyan-400 mr-3"></i>Sub-second Telegram Alerts</li>
+                <li class="flex items-center"><i class="fa-solid fa-check text-cyan-400 mr-3"></i>DeFi Yield Heatmaps</li>
+              </ul>
+            </div>
+            <button class="w-full py-3.5 rounded-xl font-bold bg-gradient-to-r from-cyan-500 to-purple-600 text-white hover:opacity-95 transition-all shadow-lg shadow-cyan-500/30">
+              Get Started Now
+            </button>
+          </div>
+
+          <!-- Tier 3 -->
+          <div class="glass-card rounded-3xl p-8 flex flex-col justify-between border border-slate-800 hover:border-slate-700 transition-all">
+            <div>
+              <h3 class="text-xl font-bold text-white mb-2">Institutional</h3>
+              <p class="text-slate-400 text-xs mb-6">Custom API access for funds and quantitative algorithmic trading.</p>
+              <div class="mb-6">
+                <span class="text-4xl font-black text-white">$249</span>
+                <span class="text-slate-400 text-sm">/ month</span>
+              </div>
+              <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                <li class="flex items-center"><i class="fa-solid fa-check text-purple-400 mr-3"></i>Full REST & WebSocket API</li>
+                <li class="flex items-center"><i class="fa-solid fa-check text-purple-400 mr-3"></i>Custom Machine Learning Models</li>
+                <li class="flex items-center"><i class="fa-solid fa-check text-purple-400 mr-3"></i>Dedicated Key Account Manager</li>
+              </ul>
+            </div>
+            <button class="w-full py-3.5 rounded-xl font-bold bg-slate-800 hover:bg-slate-700 text-white transition-colors">
+              Contact Sales
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 border-t border-slate-900 py-12 text-slate-500 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center space-x-3">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-cyan-500 to-purple-600 flex items-center justify-center text-slate-950 font-bold">
+          <i class="fa-solid fa-bolt text-sm"></i>
+        </div>
+        <span class="text-lg font-bold text-white">NovaPulse</span>
+      </div>
+      <div class="flex space-x-6">
+        <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fa-brands fa-twitter text-lg"></i></a>
+        <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fa-brands fa-discord text-lg"></i></a>
+        <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fa-brands fa-github text-lg"></i></a>
+        <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fa-brands fa-telegram text-lg"></i></a>
+      </div>
+      <p>© 2025 NovaPulse Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Vanilla JS Interactive Switching Logic -->
+  <script>
+    function switchFeatureTab(tabName) {
+      const tabs = ['whale', 'ai', 'defi'];
+      tabs.forEach(t => {
+        const content = document.getElementById(`tab-content-${t}`);
+        const btn = document.getElementById(`tab-btn-${t}`);
+        if (t === tabName) {
+          content.classList.remove('hidden');
+          btn.className = "px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-gradient-to-r from-cyan-500 to-purple-600 text-white shadow-lg shadow-cyan-500/20";
+        } else {
+          content.classList.add('hidden');
+          btn.className = "px-5 py-2.5 rounded-xl text-sm font-bold transition-all text-slate-400 hover:text-white";
+        }
+      });
+    }
+
+    function scrollToSection(id) {
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function showTab(id) {
+      scrollToSection(id);
+    }
+  </script>
+</body>
+</html>
